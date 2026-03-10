@@ -5,7 +5,7 @@ float Rata_rata(float a, float b){
     return (a+b)/2;
 }
 
-string status (float r){
+string status_lulus (float r){
     if (r >= 60)
         return "Lolos";
     else if (r >= 50)
@@ -24,4 +24,8 @@ int main(){
     cin >> nilBI;
     cout << "Masukan Nilai Matematika = ";
     cin >> nilMT;
+
+    rerata = Rata_rata(nilBI,nilMT);
+
+    cout << "Status Kelulusan = "<< status_lulus(rerata) << ", dengan nilai rerata = " << rerata << endl;
 }
