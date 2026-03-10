@@ -15,3 +15,8 @@ string status (float r){
     else
         return "Gagal";
 }
+
+int main(){
+    float nilBI,nilMT,rerata;
+    string status;
+}
