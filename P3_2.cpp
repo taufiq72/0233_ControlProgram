@@ -19,4 +19,9 @@ string status (float r){
 int main(){
     float nilBI,nilMT,rerata;
     string status;
+
+    cout << "Masukan Nilai Bahasa Inggris = ";
+    cin >> nilBI;
+    cout << "Masukan Nilai Matematika = ";
+    cin >> nilMT;
 }
